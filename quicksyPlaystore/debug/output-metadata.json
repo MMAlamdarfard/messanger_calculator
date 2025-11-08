@@ -1,0 +1,72 @@
+{
+  "version": 3,
+  "artifactType": {
+    "type": "APK",
+    "kind": "Directory"
+  },
+  "applicationId": "im.quicksy.client",
+  "variantName": "quicksyPlaystoreDebug",
+  "elements": [
+    {
+      "type": "UNIVERSAL",
+      "filters": [],
+      "attributes": [],
+      "versionCode": 4211800,
+      "versionName": "2.17.0+playstore",
+      "outputFile": "conversations-quicksy-playstore-universal-debug.apk"
+    },
+    {
+      "type": "ONE_OF_MANY",
+      "filters": [
+        {
+          "filterType": "ABI",
+          "value": "armeabi-v7a"
+        }
+      ],
+      "attributes": [],
+      "versionCode": 4211801,
+      "versionName": "2.17.0+playstore",
+      "outputFile": "conversations-quicksy-playstore-armeabi-v7a-debug.apk"
+    },
+    {
+      "type": "ONE_OF_MANY",
+      "filters": [
+        {
+          "filterType": "ABI",
+          "value": "arm64-v8a"
+        }
+      ],
+      "attributes": [],
+      "versionCode": 4211804,
+      "versionName": "2.17.0+playstore",
+      "outputFile": "conversations-quicksy-playstore-arm64-v8a-debug.apk"
+    },
+    {
+      "type": "ONE_OF_MANY",
+      "filters": [
+        {
+          "filterType": "ABI",
+          "value": "x86"
+        }
+      ],
+      "attributes": [],
+      "versionCode": 4211802,
+      "versionName": "2.17.0+playstore",
+      "outputFile": "conversations-quicksy-playstore-x86-debug.apk"
+    },
+    {
+      "type": "ONE_OF_MANY",
+      "filters": [
+        {
+          "filterType": "ABI",
+          "value": "x86_64"
+        }
+      ],
+      "attributes": [],
+      "versionCode": 4211803,
+      "versionName": "2.17.0+playstore",
+      "outputFile": "conversations-quicksy-playstore-x86_64-debug.apk"
+    }
+  ],
+  "elementType": "File"
+}
